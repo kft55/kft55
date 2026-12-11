@@ -36,10 +36,6 @@
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kft55&layout=compact&theme=dracula&hide_border=true" />
 </p>
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=kft55&theme=dracula&no-frame=true&row=1&column=6" />
-</p>
-
 ---
 
 <p align="center">
