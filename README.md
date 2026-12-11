@@ -1,11 +1,10 @@
 <h1 align="center">Hi, I'm Abdul Karim 👋</h1>
-<h3 align="center">AI/ML Engineer & Operations · Cyber Security Engineer</h3>
+<h3 align="center">Cyber Security & AI/ML Engineer</h3>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=kft55&style=flat-square&color=blueviolet" alt="profile views" />
 </p>
 
-- 🛡️ Into **AI security**: LLM red teaming, prompt-injection testing, securing AI agents
 - 🎓 B.S. Cyber Security Engineering, **George Mason University**
 - 📫 Reach me: aboodfet7@gmail.com
 
